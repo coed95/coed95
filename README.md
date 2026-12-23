@@ -28,9 +28,8 @@ application logic and software architecture.
 | [Battleship](https://github.com/coed95/battleship) | Turn-based game with an automated opponent, modular architecture and unit tests. | JavaScript, Jest, Vite |
 | [Memory Game](https://github.com/coed95/wow-memory-game) | Memory card game with randomized selection and score tracking. | React, JavaScript |
 | [Todo List](https://github.com/coed95/todo-list) | Task management application with project organization and persistent storage. | JavaScript, Webpack |
-| [Hash Map](https://github.com/coed95/hash-map) | Custom hash map with collision handling and dynamic resizing. | JavaScript, Jest |
 | [Knights Travails](https://github.com/coed95/knights-travails) | Shortest path calculation using breadth-first search. | JavaScript, BFS |
-| [Binary Search Tree](https://github.com/coed95/binary-search-tree) | Tree operations, recursive traversals and rebalancing. | JavaScript, Jest |
+| [Silverback](https://github.com/coed95/silverback) | A simple discord music bot. | JavaScript |
 
 ## Currently Learning
 
