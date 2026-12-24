@@ -29,7 +29,7 @@ application logic and software architecture.
 | [Memory Game](https://github.com/coed95/wow-memory-game) | Memory card game with randomized selection and score tracking. | React, JavaScript |
 | [Todo List](https://github.com/coed95/todo-list) | Task management application with project organization and persistent storage. | JavaScript, Webpack |
 | [Knights Travails](https://github.com/coed95/knights-travails) | Shortest path calculation using breadth-first search. | JavaScript, BFS |
-| [Silverback](https://github.com/coed95/silverback) | A simple discord music bot. | JavaScript |
+| [Silverback](https://github.com/coed95/silverback) | Yet Another Discord Music Bot. | JavaScript, Jest, Vite |
 
 ## Currently Learning
 
